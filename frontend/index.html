@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="McBaigs premium Canadian maple syrup — organic, artisanal, and sustainably harvested."
+    />
+    <title>McBaigs | Pure Canadian Maple Syrup</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+    <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script defer src="scripts/script.js"></script>
+  </head>
+  <body>
+    <div class="loader" id="loader"><span>McBaigs</span></div>
+    <header class="header" id="top">
+      <nav class="navbar container">
+        <a href="#top" class="logo">McBaigs</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li><li><a href="#products">Products</a></li><li><a href="#wholesale">Wholesale</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero parallax" id="hero">
+        <div class="overlay"></div>
+        <div class="hero-content container" data-aos="fade-up">
+          <p class="eyebrow">Crafted in Canada</p>
+          <h1>Pure Canadian Maple Syrup</h1>
+          <p>Luxury maple experiences from sustainably harvested forests to your table.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Explore Collection</a>
+            <a href="#wholesale" class="btn btn-secondary">Wholesale Inquiry</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section container" id="about">
+        <div class="about-grid">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1624643905070-5875f8ad8486?auto=format&fit=crop&w=1200&q=80" alt="Premium maple syrup pour" data-aos="zoom-in" />
+          <div data-aos="fade-left">
+            <h2>Rooted in Canadian Heritage</h2>
+            <p>McBaigs honors generations of maple craftsmanship through organic methods, artisan filtering, and mindful bottling.</p>
+            <div class="counters">
+              <article><h3 data-counter="75">0</h3><p>Years Legacy</p></article>
+              <article><h3 data-counter="100">0</h3><p>Natural Purity %</p></article>
+              <article><h3 data-counter="42">0</h3><p>Harvest Acres</p></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="products section" id="products">
+        <div class="container">
+          <h2 data-aos="fade-up">Signature Collection</h2>
+          <div class="product-grid">
+            <article class="product-card" data-aos="fade-up"><img loading="lazy" src="https://images.unsplash.com/photo-1625908883365-6d5824691abee?auto=format&fit=crop&w=900&q=80" alt="Classic Maple" /><h3>Classic Maple</h3><p>Golden delicate sweetness.</p><button class="btn btn-primary">Shop Now</button></article>
+            <article class="product-card" data-aos="fade-up" data-aos-delay="100"><img loading="lazy" src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80" alt="Dark Robust" /><h3>Dark Robust</h3><p>Deep caramel profile.</p><button class="btn btn-primary">Shop Now</button></article>
+            <article class="product-card" data-aos="fade-up" data-aos-delay="200"><img loading="lazy" src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80" alt="Vanilla Infused" /><h3>Vanilla Infused</h3><p>Silky aromatic blend.</p><button class="btn btn-primary">Shop Now</button></article>
+            <article class="product-card" data-aos="fade-up" data-aos-delay="300"><img loading="lazy" src="https://images.unsplash.com/photo-1617263181624-9d6f8f8c2da2?auto=format&fit=crop&w=900&q=80" alt="Oak Barrel Aged" /><h3>Oak Barrel Aged</h3><p>Rare aged reserve.</p><button class="btn btn-primary">Shop Now</button></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="features section container">
+        <h2 data-aos="fade-up">Why Choose McBaigs</h2>
+        <div class="feature-grid">
+          <div class="glass" data-aos="fade-up">100% Natural</div><div class="glass" data-aos="fade-up">Certified Organic</div><div class="glass" data-aos="fade-up">Canadian Harvest</div><div class="glass" data-aos="fade-up">Premium Quality</div><div class="glass" data-aos="fade-up">Fast Shipping</div>
+        </div>
+      </section>
+
+      <section class="wholesale section" id="wholesale">
+        <div class="container wholesale-card" data-aos="fade-up">
+          <h2>Wholesale Partnerships</h2><p>Curated supply programs for restaurants, retailers, and global distributors.</p><a class="btn btn-secondary" href="#contact">Become a Partner</a>
+        </div>
+      </section>
+
+      <section class="testimonials section container">
+        <h2 data-aos="fade-up">Client Testimonials</h2>
+        <div class="carousel" id="carousel">
+          <blockquote class="glass active">“The most refined maple syrup in our Michelin kitchen.” <cite>— Chef Laurent</cite></blockquote>
+          <blockquote class="glass">“Elegant packaging and unforgettable flavor depth.” <cite>— Maison Épicerie</cite></blockquote>
+          <blockquote class="glass">“Our customers ask for McBaigs by name.” <cite>— North Shore Market</cite></blockquote>
+        </div>
+      </section>
+
+      <section class="gallery section container" id="gallery">
+        <h2 data-aos="fade-up">Gallery</h2>
+        <div class="gallery-grid">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1611691543546-a98b3f4ca407?auto=format&fit=crop&w=1000&q=80" alt="Maple trees" />
+          <img loading="lazy" src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1000&q=80" alt="Luxury bottle" />
+          <img loading="lazy" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80" alt="Breakfast syrup" />
+          <img loading="lazy" src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=1000&q=80" alt="Maple texture" />
+        </div>
+      </section>
+
+      <section class="newsletter section" id="contact">
+        <div class="container" data-aos="zoom-in">
+          <h2>Join the McBaigs Circle</h2>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" name="email" placeholder="Enter your email" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div><h3>McBaigs</h3><p>Luxury Canadian Maple Syrup.</p></div>
+        <div><a href="#about">About</a><a href="#products">Products</a><a href="#wholesale">Wholesale</a></div>
+        <div><p>hello@mcbaigs.com</p><p>+1 (000) 000-0000</p></div>
+      </div>
+      <p class="copy">© 2026 McBaigs. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
